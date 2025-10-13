@@ -1,18 +1,8 @@
 
 
-bu projeyi en baştan balayarak sıfırdan geliştirmeme yardfım et.
-böyle  olacak gibi değil
-
-
-
- Mevcut projeyi anlamaya çalışmak yerine, sıfırdan temiz bir AI OS sistemi geliştirelim. Bu çok daha mantıklı bir yaklaşım.
-
-EyayOS - Sıfırdan AI İşletim Sistemi
 
 1) Sistem Mimarisi
 
-Run
-Copy code
 EyayOS/
 ├── core/                 # Çekirdek sistem
 │   ├── kernel/          # Ana çekirdek
@@ -32,7 +22,7 @@ EyayOS/
 │   └── api/            # REST API
 ├── agents/             # AI Ajanları
 └── plugins/            # Eklentiler
-12) Teknoloji Stack'i
+2) Teknoloji Stack'i
 Backend: Python 3.11+ (FastAPI)
 AI/ML: PyTorch, Transformers, LangChain
 Veritabanı: PostgreSQL + Redis + Qdrant (vektör DB)
@@ -46,7 +36,7 @@ Başlayalım:
 EyayOS - Servis Odaklı Mimari
  Ana Proje Yapısı
 
-mkdir ~/eyayos-ai && cd ~/eyayos-ai
+mkdir ~/eyayos && cd ~/eyayos
 
 # Ana orchestration klasörü
 mkdir -p altyapı/{docker,k8s,monitoring}
